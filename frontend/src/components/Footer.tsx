@@ -22,7 +22,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Converters</h4>
             <ul>
-              <li><Link href="/mp3-to-midi">MP3 to MIDI</Link></li>
+              <li><Link href="/">MP3 to MIDI</Link></li>
               <li><Link href="/wav-to-midi">WAV to MIDI</Link></li>
               <li><Link href="/audio-to-midi">Audio to MIDI</Link></li>
               <li><Link href="/midi-to-mp3">MIDI to MP3</Link></li>
@@ -32,7 +32,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Tools</h4>
             <ul>
-              <li><Link href="/mp3-to-midi">MP3 to MIDI</Link></li>
+              <li><Link href="/">MP3 to MIDI</Link></li>
               <li><Link href="/convert-midi-to-mp3">Convert MIDI to MP3</Link></li>
             </ul>
           </div>

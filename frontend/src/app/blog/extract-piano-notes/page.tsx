@@ -85,7 +85,7 @@ export default function Article() {
             </p>
             <p>
               run the <Link href="/audio-to-midi">audio</Link> through an
-                            <Link href="/piano-to-midi">AI piano transcription tool</Link> (like <Link href="/mp3-to-midi">MP3toMIDI</Link>)
+                            <Link href="/piano-to-midi">AI piano transcription tool</Link> (like <Link href="/">MP3toMIDI</Link>)
               every note, open it in your DAW or sheet music software, and start practicing. The
               whole process takes about 60 seconds.
             </p>

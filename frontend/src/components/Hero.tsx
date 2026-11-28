@@ -6,9 +6,11 @@ import MidiPreview from "@/components/MidiPreview";
 
 export default function Hero({
   title,
+  subtitle,
   description,
 }: {
   title?: ReactNode;
+  subtitle?: ReactNode;
   description?: string;
 } = {}) {
   const [file, setFile] = useState<File | null>(null);
@@ -67,6 +69,8 @@ export default function Hero({
               </>
             )}
           </h1>
+
+          {subtitle ? <p className="hero-subtitle">{subtitle}</p> : null}
 
           <p>
             {description ??

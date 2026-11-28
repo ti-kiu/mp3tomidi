@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 };
 
 const formats = [
-  { href: "/mp3-to-midi", name: "MP3", note: "The usual lossy download. A high bitrate is easier to transcribe than a heavily compressed file." },
+  { href: "/", name: "MP3", note: "The usual lossy download. A high bitrate is easier to transcribe than a heavily compressed file." },
   { href: "/wav-to-midi", name: "WAV", note: "Uncompressed audio. Useful when you already exported a mix or stem as WAV." },
   { href: "/flac-to-midi", name: "FLAC", note: "Lossless and smaller than WAV. The browser decodes it the same way as other local files." },
   { href: "/ogg-to-midi", name: "OGG", note: "An open lossy format. Drop the file here if that is what you have." },
@@ -68,7 +68,7 @@ export default function AudioToMidiPage() {
         <section className="article-body" style={{ margin: "0 auto 64px", padding: "0 24px" }}>
           <h2>Same converter, whatever the file extension is</h2>
           <p>
-            <Link href="/mp3-to-midi">MP3 to MIDI</Link> is the page for people searching that exact phrase.
+            <Link href="/">MP3 to MIDI</Link> is the page for people searching that exact phrase.
             This page is the general one: you already have audio, and you want note data. The drop zone
             above is the real converter. It does not send the file to a server, and it does not ask you
             to create an account.

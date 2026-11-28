@@ -52,7 +52,7 @@ export default function Page() {
             <p>The sound quality of your MP3 depends on the instrument you use. A good piano SoundFont will make a MIDI piano piece sound realistic. A cheap General MIDI set will sound like a 1990s ringtone. Match the instrument to the original source material for the best results.</p>
             <p>Adding a touch of reverb after rendering makes a big difference. Dry MIDI playback sounds lifeless and artificial. Even a small room reverb places the sound in a physical space and makes it much more pleasant to listen to.</p>
             <h2>Export settings</h2>
-            <p>When rendering to MP3, use at least 192kbps for decent quality. For professional use, render to WAV first, then convert to MP3 only if you need the smaller file size. Normalize the output to avoid clipping or quiet playback. Need to go the other way? Try our <Link href="/mp3-to-midi">MP3 to MIDI converter</Link>.</p>
+            <p>When rendering to MP3, use at least 192kbps for decent quality. For professional use, render to WAV first, then convert to MP3 only if you need the smaller file size. Normalize the output to avoid clipping or quiet playback. Need to go the other way? Try our <Link href="/">MP3 to MIDI converter</Link>.</p>
 
             <div className="landing-cta">
               <a href="/" className="cta">Try the Converter — It&apos;s Free</a>
