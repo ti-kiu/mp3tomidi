@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ACCURACY_ANSWER } from "@/lib/modelCopy";
+import { ACCURACY_ANSWER, FILE_SIZE_ANSWER } from "@/lib/modelCopy";
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -29,7 +29,7 @@ export default function FAQ() {
     },
     {
       q: "Is there a file size limit?",
-      a: "We support audio files up to 50MB, which typically corresponds to 10-15 minutes of audio. For best results, we recommend using clean, single-instrument recordings or separated stems.",
+      a: FILE_SIZE_ANSWER,
     },
     {
       q: "Does it work on mobile?",

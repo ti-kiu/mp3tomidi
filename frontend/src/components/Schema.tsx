@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ACCURACY_ANSWER } from "@/lib/modelCopy";
+import { ACCURACY_ANSWER, FILE_SIZE_ANSWER } from "@/lib/modelCopy";
 import { howToForPath, toolSchemaForPath, type HowToSpec } from "@/lib/pageHowTo";
 
 export function SoftwareApplicationSchema() {
@@ -62,7 +62,7 @@ export function FAQPageSchema({ items, url }: { items?: { question: string; answ
     },
     {
       question: "Is there a file size limit?",
-      answer: "We support files up to 50MB, which covers most audio files up to 60 minutes of high-quality audio.",
+      answer: FILE_SIZE_ANSWER,
     },
     {
       question: "Does it work on mobile?",

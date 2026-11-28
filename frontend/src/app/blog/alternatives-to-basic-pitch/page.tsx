@@ -45,7 +45,7 @@ const faqItems = [
   {
     question: "Is there a MIDI converter that doesn't require uploading files?",
     answer:
-      "Yes. MP3toMIDI processes all audio directly in your browser using WebAssembly. Your files never leave your device. This also means it works offline once the page loads, and there's no file size limit imposed by a server.",
+      "Yes. MP3toMIDI processes all audio directly in your browser using WebAssembly. Your files never leave your device. This also means it works offline once the page loads. The converter accepts files up to 50MB.",
   },
   {
     question: "Which MIDI converter is most accurate?",
@@ -497,7 +497,7 @@ export default function Article() {
               </h2>
               <p style={{ marginBottom: "1.5rem", opacity: 0.9 }}>
                 Convert your audio to MIDI right now — no upload, no signup,
-                no file size limit.
+                files up to 50MB.
               </p>
               <Link
                 href="/"

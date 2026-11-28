@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "M4A to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert M4A to MIDI in your browser | MP3toMIDI",
   description:
     "Convert M4A to MIDI in your browser. Free, no signup, no file upload. AI-powered Apple audio to MIDI conversion.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free m4a to midi"
   ],
   openGraph: {
-    title: "M4A to MIDI Converter — Free, Browser-Based",
+    title: "Convert M4A to MIDI in your browser",
     description:
       "Convert M4A to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/m4a-to-midi",
@@ -40,7 +40,7 @@ export default function M4AToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="M4A to MIDI Converter — Free, Browser-Based"
+        title="Convert M4A to MIDI in your browser"
         description="Convert M4A files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/m4a-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function M4AToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "M4A to MIDI", href: "/m4a-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert M4A to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

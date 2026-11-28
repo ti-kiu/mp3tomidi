@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "WAV to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert WAV to MIDI in your browser | MP3toMIDI",
   description:
     "Convert WAV to MIDI in your browser. Free, no signup, no file upload. AI-powered audio to MIDI for music producers and DJs.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free wav to midi",
   ],
   openGraph: {
-    title: "WAV to MIDI Converter — Free, Browser-Based",
+    title: "Convert WAV to MIDI in your browser",
     description:
       "Convert WAV to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/wav-to-midi",
@@ -40,7 +40,7 @@ export default function WavToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="WAV to MIDI Converter — Free, Browser-Based"
+        title="Convert WAV to MIDI in your browser"
         description="Convert WAV files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/wav-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function WavToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "WAV to MIDI", href: "/wav-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert WAV to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

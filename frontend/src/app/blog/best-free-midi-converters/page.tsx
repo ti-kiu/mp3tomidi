@@ -248,7 +248,7 @@ export default function Article() {
             {/* CTA */}
             <section style={{ marginTop: "3rem", padding: "2rem", background: "#EA580C", borderRadius: "12px", textAlign: "center", color: "white" }}>
               <h2 style={{ fontSize: "1.5rem", fontWeight: 600, marginBottom: "1rem" }}>Try the Best Free MIDI Converter</h2>
-              <p style={{ marginBottom: "1.5rem", opacity: 0.9 }}>No signup, no upload, no file size limit. Convert your audio in seconds.</p>
+              <p style={{ marginBottom: "1.5rem", opacity: 0.9 }}>No signup, no upload, files up to 50MB. Convert your audio in seconds.</p>
               <Link href="/" style={{ display: "inline-block", padding: "0.75rem 2rem", background: "white", color: "#EA580C", borderRadius: "8px", fontWeight: 600, textDecoration: "none" }}>
                 Convert Audio to MIDI →
               </Link>

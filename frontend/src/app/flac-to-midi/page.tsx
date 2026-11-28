@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "FLAC to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert FLAC to MIDI in your browser | MP3toMIDI",
   description:
     "Convert FLAC to MIDI in your browser. Free, no signup, no file upload. AI-powered lossless audio to MIDI conversion.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free flac to midi"
   ],
   openGraph: {
-    title: "FLAC to MIDI Converter — Free, Browser-Based",
+    title: "Convert FLAC to MIDI in your browser",
     description:
       "Convert FLAC to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/flac-to-midi",
@@ -40,7 +40,7 @@ export default function FLACToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="FLAC to MIDI Converter — Free, Browser-Based"
+        title="Convert FLAC to MIDI in your browser"
         description="Convert FLAC files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/flac-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function FLACToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "FLAC to MIDI", href: "/flac-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert FLAC to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

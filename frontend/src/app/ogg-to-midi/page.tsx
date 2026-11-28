@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "OGG to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert OGG to MIDI in your browser | MP3toMIDI",
   description:
     "Convert OGG to MIDI in your browser. Free, no signup, no file upload. AI-powered audio to MIDI for music producers.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free ogg to midi"
   ],
   openGraph: {
-    title: "OGG to MIDI Converter — Free, Browser-Based",
+    title: "Convert OGG to MIDI in your browser",
     description:
       "Convert OGG to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/ogg-to-midi",
@@ -40,7 +40,7 @@ export default function OGGToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="OGG to MIDI Converter — Free, Browser-Based"
+        title="Convert OGG to MIDI in your browser"
         description="Convert OGG files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/ogg-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function OGGToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "OGG to MIDI", href: "/ogg-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert OGG to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

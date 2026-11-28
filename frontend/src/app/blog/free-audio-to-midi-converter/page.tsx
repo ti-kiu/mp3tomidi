@@ -386,7 +386,7 @@ export default function Article() {
             <section style={{ marginTop: "3rem", padding: "2rem", background: "#EA580C", borderRadius: "12px", textAlign: "center", color: "white" }}>
               <h2 style={{ fontSize: "1.5rem", fontWeight: 600, marginBottom: "1rem" }}>Try the Truly Free Converter</h2>
               <p style={{ marginBottom: "1.5rem", opacity: 0.9 }}>
-                No signup. No watermark. No limits. Upload your audio and get a clean MIDI file in seconds.
+                No signup. No watermark. Files up to 50MB. Upload your audio and get a clean MIDI file in seconds.
               </p>
               <Link href="/" style={{ display: "inline-block", padding: "0.75rem 2rem", background: "white", color: "#EA580C", borderRadius: "8px", fontWeight: 600, textDecoration: "none" }}>
                 Convert Audio to MIDI Free →

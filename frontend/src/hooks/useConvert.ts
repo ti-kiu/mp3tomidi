@@ -7,6 +7,7 @@ import {
   ConversionProgress,
   ConversionResult,
 } from "@/lib/basicPitch";
+import { exceedsAudioSizeLimit, FILE_TOO_LARGE_MESSAGE } from "@/lib/modelCopy";
 
 export type ConversionState =
   | "idle"
@@ -25,9 +26,16 @@ export function useConvert() {
 
   const convert = useCallback(async (file: File) => {
     abortRef.current = false;
-    setState("loading");
     setProgress(0);
     setResult(null);
+
+    if (exceedsAudioSizeLimit(file.size)) {
+      setError(FILE_TOO_LARGE_MESSAGE);
+      setState("error");
+      return;
+    }
+
+    setState("loading");
     setError(null);
 
     try {

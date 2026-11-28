@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "Opus to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert OPUS to MIDI in your browser | MP3toMIDI",
   description:
     "Convert Opus to MIDI in your browser. Free, no signup, no file upload. AI-powered Opus audio to MIDI conversion.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free opus to midi"
   ],
   openGraph: {
-    title: "Opus to MIDI Converter — Free, Browser-Based",
+    title: "Convert OPUS to MIDI in your browser",
     description:
       "Convert Opus to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/opus-to-midi",
@@ -40,7 +40,7 @@ export default function OpusToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="Opus to MIDI Converter — Free, Browser-Based"
+        title="Convert OPUS to MIDI in your browser"
         description="Convert Opus files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/opus-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function OpusToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Opus to MIDI", href: "/opus-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert OPUS to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />
