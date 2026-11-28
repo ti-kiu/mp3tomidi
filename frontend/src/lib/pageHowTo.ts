@@ -68,7 +68,6 @@ const MIDI_TO_AUDIO: HowToSpec = {
 
 const HOW_TOS: Record<string, HowToSpec> = {
   "/": audioHowTo("MP3", "an MP3, WAV, or FLAC file"),
-  "/mp3-to-midi": audioHowTo("MP3", "an MP3 file"),
   "/wav-to-midi": audioHowTo("WAV", "a WAV file"),
   "/flac-to-midi": audioHowTo("FLAC", "a FLAC file"),
   "/ogg-to-midi": audioHowTo("OGG", "an OGG file"),
@@ -148,7 +147,6 @@ const HOW_TOS: Record<string, HowToSpec> = {
       },
     ],
   },
-  "/blog/how-to-convert-mp3-to-midi": audioHowTo("MP3", "an MP3 file"),
   "/blog/mp3-to-midi-guide": audioHowTo("MP3", "an MP3 file"),
   "/blog/convert-audio-to-midi": audioHowTo("Audio", "an MP3, WAV, FLAC, OGG, or M4A file"),
   "/blog/extract-piano-notes": instrumentHowTo("Piano"),
@@ -187,7 +185,6 @@ export function howToForPath(path: string): HowToSpec | null {
 
 const TOOL_NAMES: Record<string, string> = {
   "/": "MP3 to MIDI Converter",
-  "/mp3-to-midi": "MP3 to MIDI Converter",
   "/wav-to-midi": "WAV to MIDI Converter",
   "/flac-to-midi": "FLAC to MIDI Converter",
   "/ogg-to-midi": "OGG to MIDI Converter",

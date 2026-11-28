@@ -91,7 +91,17 @@ export default function Home() {
       />
       <Header />
       <main>
-        <Hero />
+        <Hero
+          title="Convert MP3 to MIDI in your browser"
+          subtitle={
+            <>
+              Drop a track.
+              <br />
+              <span>Get the notes.</span>
+            </>
+          }
+          description="Your file never leaves the browser. Preview the notes, then download a .mid file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <WhatIsMidi />

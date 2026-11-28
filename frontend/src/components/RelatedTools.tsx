@@ -4,7 +4,7 @@ type Tool = { href: string; label: string; desc: string };
 
 // 格式转换工具页
 const converters: Tool[] = [
-  { href: "/mp3-to-midi", label: "MP3 to MIDI", desc: "Convert MP3 audio to editable MIDI files" },
+  { href: "/", label: "MP3 to MIDI", desc: "Convert MP3 audio to editable MIDI files" },
   { href: "/wav-to-midi", label: "WAV to MIDI", desc: "Convert WAV audio to MIDI" },
   { href: "/flac-to-midi", label: "FLAC to MIDI", desc: "Convert lossless FLAC to MIDI" },
   { href: "/ogg-to-midi", label: "OGG to MIDI", desc: "Convert OGG audio to MIDI" },
@@ -48,7 +48,6 @@ const allTools = [...converters, ...instruments];
 // 每个页面应该链接到哪些相关页面
 const relatedMap: Record<string, Tool[]> = {
   // 核心格式转换页
-  "/mp3-to-midi": [converters[1], converters[2], converters[9], instruments[0], instruments[1], resources[0]],
   "/wav-to-midi": [converters[0], converters[2], converters[9], instruments[0], resources[0]],
   "/flac-to-midi": [converters[0], converters[1], converters[9], instruments[0], resources[0]],
   "/ogg-to-midi": [converters[0], converters[1], converters[9], instruments[0], resources[0]],

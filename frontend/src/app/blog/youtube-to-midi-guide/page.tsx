@@ -174,7 +174,7 @@ export default function Article() {
 
             <h3>Step 3: Use the MIDI file</h3>
             <p>
-              The downloaded <Link href="/mp3-to-midi">.mid MIDI file</Link> works in any DAW — Ableton, FL Studio, Logic Pro,
+              The downloaded <Link href="/">.mid MIDI file</Link> works in any DAW — Ableton, FL Studio, Logic Pro,
               GarageBand, Cubase, or Reaper. Import it and you'll see every note on a piano roll.
               From there you can:
             </p>

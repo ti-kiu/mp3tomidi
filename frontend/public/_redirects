@@ -1,14 +1,24 @@
-# Near-duplicate MP3-to-MIDI URLs permanently redirect to the canonical tool page.
-# Cloudflare Pages and Netlify read this file from the published output.
-/mp3-to-midi-converter /mp3-to-midi 301
-/mp3-to-midi-converter/ /mp3-to-midi 301
-/convert-mp3-to-midi /mp3-to-midi 301
-/convert-mp3-to-midi/ /mp3-to-midi 301
-/turn-mp3-to-midi /mp3-to-midi 301
-/turn-mp3-to-midi/ /mp3-to-midi 301
-/mp3-to-midi-ai /mp3-to-midi 301
-/mp3-to-midi-ai/ /mp3-to-midi 301
-/mp3-to-midi-file-conversion /mp3-to-midi 301
-/mp3-to-midi-file-conversion/ /mp3-to-midi 301
-/convert-mp3-file-to-midi /mp3-to-midi 301
-/convert-mp3-file-to-midi/ /mp3-to-midi 301
+# Permanent redirects. Cloudflare Pages, Netlify, and Vercel preserve the
+# original query string when the destination does not set one, so ? variants
+# are not listed separately. Trailing-slash variants are explicit.
+# Older MP3 aliases go straight to the homepage (no hop through /mp3-to-midi).
+/mp3-to-midi / 301
+/mp3-to-midi/ / 301
+/mp3-to-midi-converter / 301
+/mp3-to-midi-converter/ / 301
+/convert-mp3-to-midi / 301
+/convert-mp3-to-midi/ / 301
+/turn-mp3-to-midi / 301
+/turn-mp3-to-midi/ / 301
+/mp3-to-midi-ai / 301
+/mp3-to-midi-ai/ / 301
+/mp3-to-midi-file-conversion / 301
+/mp3-to-midi-file-conversion/ / 301
+/convert-mp3-file-to-midi / 301
+/convert-mp3-file-to-midi/ / 301
+/blog/how-to-convert-mp3-to-midi /blog/mp3-to-midi-guide 301
+/blog/how-to-convert-mp3-to-midi/ /blog/mp3-to-midi-guide 301
+/blog/mp3-to-midi-online-free / 301
+/blog/mp3-to-midi-online-free/ / 301
+/blog/midi-converter-online / 301
+/blog/midi-converter-online/ / 301

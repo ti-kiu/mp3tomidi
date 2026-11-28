@@ -147,7 +147,7 @@ export default function Article() {
                 </thead>
                 <tbody>
                   <tr>
-                    <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}><Link href="/mp3-to-midi">MP3</Link></td>
+                    <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}><Link href="/">MP3</Link></td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}>Lossy</td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}>Most common format, great for quick conversions</td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb", color: "#16a34a" }}>Excellent (256kbps+)</td>

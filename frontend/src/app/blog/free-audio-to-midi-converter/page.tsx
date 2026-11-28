@@ -230,7 +230,7 @@ export default function Article() {
             <p>
               MP3toMIDI works differently from most tools in this space. There's no account system,
               no freemium tier, and no upsell funnel. You visit the site, upload your{" "}
-              <Link href="/mp3-to-midi">MP3</Link>,{" "}
+              <Link href="/">MP3</Link>,{" "}
               <Link href="/wav-to-midi">WAV</Link>,{" "}
               <Link href="/flac-to-midi">FLAC</Link>, or any other{" "}
               <Link href="/audio-to-midi">audio file</Link>, and download your MIDI.
@@ -278,7 +278,7 @@ export default function Article() {
                 </thead>
                 <tbody>
                   <tr>
-                    <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}><Link href="/mp3-to-midi">MP3</Link></td>
+                    <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}><Link href="/">MP3</Link></td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}>Lossy</td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}>Same Basic Pitch model</td>
                     <td style={{ padding: "0.75rem", borderBottom: "1px solid #e5e7eb" }}>Most common format, good enough for most uses</td>

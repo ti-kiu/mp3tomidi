@@ -18,8 +18,7 @@ MP3toMIDI converts audio files (MP3, WAV, FLAC, OGG, M4A) to MIDI format entirel
 
 ## Pages
 
-- [/](https://mp3tomidi.vip) — Main converter tool
-- [/mp3-to-midi](https://mp3tomidi.vip/mp3-to-midi) — MP3 to MIDI conversion details
+- [/](https://mp3tomidi.vip) — Main MP3 to MIDI converter
 - [/wav-to-midi](https://mp3tomidi.vip/wav-to-midi) — WAV to MIDI conversion details
 - [/audio-to-midi](https://mp3tomidi.vip/audio-to-midi) — General audio to MIDI guide
 - [/compare](https://mp3tomidi.vip/compare) — Comparison with Melodyne, AnthemScore, and other converters

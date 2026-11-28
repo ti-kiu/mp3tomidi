@@ -80,7 +80,7 @@ export default function Article() {
           <div className="article-body">
             <p>
               One of the most common questions we get is whether it matters if you convert an{" "}
-              <Link href="/mp3-to-midi">MP3 to MIDI</Link> or a{" "}
+              <Link href="/">MP3 to MIDI</Link> or a{" "}
               <Link href="/wav-to-midi">WAV to MIDI</Link>. The short answer: for most people, it
               barely matters. The longer answer has a few nuances worth understanding.
             </p>
@@ -212,7 +212,7 @@ export default function Article() {
               The bottom line: if you have a WAV file, use it — you might get slightly better results.
               If you only have an MP3, don't bother converting it to WAV first (that won't undo the
               compression). Just use the MP3 directly with{" "}
-              <Link href="/mp3-to-midi">MP3toMIDI</Link>. The <Link href="/audio-to-midi">audio to MIDI</Link> page accepts the other formats with the same Basic Pitch model.
+              <Link href="/">MP3toMIDI</Link>. The <Link href="/audio-to-midi">audio to MIDI</Link> page accepts the other formats with the same Basic Pitch model.
             </p>
 
             {/* CTA */}

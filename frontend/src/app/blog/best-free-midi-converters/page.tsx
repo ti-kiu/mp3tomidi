@@ -84,7 +84,7 @@ export default function Article() {
               output that's barely usable.
             </p>
             <p>
-              We tested every free tool we could find and narrowed it down to five that actually work. Whether you need to convert <Link href="/mp3-to-midi">MP3 to MIDI</Link>, <Link href="/wav-to-midi">WAV to MIDI</Link>, or any other format, here's how they compare.
+              We tested every free tool we could find and narrowed it down to five that actually work. Whether you need to convert <Link href="/">MP3 to MIDI</Link>, <Link href="/wav-to-midi">WAV to MIDI</Link>, or any other format, here's how they compare.
               Here's how they compare.
             </p>
 
