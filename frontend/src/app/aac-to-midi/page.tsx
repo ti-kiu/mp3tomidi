@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "AAC to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert AAC to MIDI in your browser | MP3toMIDI",
   description:
     "Convert AAC to MIDI in your browser. Free, no signup, no file upload. AI-powered audio to MIDI for music production.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free aac to midi"
   ],
   openGraph: {
-    title: "AAC to MIDI Converter — Free, Browser-Based",
+    title: "Convert AAC to MIDI in your browser",
     description:
       "Convert AAC to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/aac-to-midi",
@@ -40,7 +40,7 @@ export default function AACToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="AAC to MIDI Converter — Free, Browser-Based"
+        title="Convert AAC to MIDI in your browser"
         description="Convert AAC files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/aac-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function AACToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "AAC to MIDI", href: "/aac-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert AAC to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

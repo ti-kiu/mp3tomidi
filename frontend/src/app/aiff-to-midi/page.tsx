@@ -10,7 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { SoftwareApplicationSchema, WebPageSchema } from "@/components/Schema";
 
 export const metadata: Metadata = {
-  title: "AIFF to MIDI Converter — Free, Browser-Based | MP3toMIDI",
+  title: "Convert AIFF to MIDI in your browser | MP3toMIDI",
   description:
     "Convert AIFF to MIDI in your browser. Free, no signup, no file upload. AI-powered Apple audio to MIDI conversion.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "free aiff to midi"
   ],
   openGraph: {
-    title: "AIFF to MIDI Converter — Free, Browser-Based",
+    title: "Convert AIFF to MIDI in your browser",
     description:
       "Convert AIFF to MIDI in your browser. Free, no signup, no file upload.",
     url: "https://mp3tomidi.vip/aiff-to-midi",
@@ -40,7 +40,7 @@ export default function AIFFToMidiPage() {
     <>
       <SoftwareApplicationSchema />
       <WebPageSchema
-        title="AIFF to MIDI Converter — Free, Browser-Based"
+        title="Convert AIFF to MIDI in your browser"
         description="Convert AIFF files to MIDI using AI in your browser. Free, private, no signup."
         url="https://mp3tomidi.vip/aiff-to-midi"
         faqQuestions={8}
@@ -50,7 +50,7 @@ export default function AIFFToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "AIFF to MIDI", href: "/aiff-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero title="Convert AIFF to MIDI in your browser" />
         <HowItWorks />
         <Features />
         <FAQ />

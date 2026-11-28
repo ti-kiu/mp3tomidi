@@ -3,6 +3,7 @@
 import { useState, useRef, type ReactNode } from "react";
 import { useConvert } from "@/hooks/useConvert";
 import MidiPreview from "@/components/MidiPreview";
+import { exceedsAudioSizeLimit, FILE_TOO_LARGE_MESSAGE } from "@/lib/modelCopy";
 
 export default function Hero({
   title,
@@ -14,18 +15,34 @@ export default function Hero({
   description?: string;
 } = {}) {
   const [file, setFile] = useState<File | null>(null);
+  const [fileError, setFileError] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const { state, progress, result, error, convert, download, reset, isConverting } =
     useConvert();
 
   const handleFile = (f: File) => {
+    if (fileInputRef.current) fileInputRef.current.value = "";
+    if (exceedsAudioSizeLimit(f.size)) {
+      setFile(null);
+      setFileError(FILE_TOO_LARGE_MESSAGE);
+      reset();
+      return;
+    }
+    setFileError(null);
     setFile(f);
     reset();
   };
 
   const handleConvert = () => {
-    if (file) convert(file);
+    if (!file) return;
+    if (exceedsAudioSizeLimit(file.size)) {
+      setFile(null);
+      setFileError(FILE_TOO_LARGE_MESSAGE);
+      reset();
+      return;
+    }
+    convert(file);
   };
 
   const handleDownload = () => {
@@ -74,7 +91,7 @@ export default function Hero({
 
           <p>
             {description ??
-              "Upload any MP3, WAV, or FLAC. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."}
+              "Drop in any MP3, WAV, or FLAC. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."}
           </p>
         </div>
 
@@ -189,7 +206,7 @@ export default function Hero({
           )}
 
           {/* Error message */}
-          {state === "error" && (
+          {(fileError || (state === "error" && error)) && (
             <div
               style={{
                 marginTop: 12,
@@ -206,7 +223,7 @@ export default function Hero({
               <span className="material-icons-outlined" style={{ fontSize: 18 }}>
                 error
               </span>
-              {error}
+              {fileError || error}
             </div>
           )}
 

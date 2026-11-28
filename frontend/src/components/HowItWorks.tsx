@@ -3,8 +3,8 @@ export default function HowItWorks() {
     {
       number: "01",
       icon: "cloud_upload",
-      title: "Upload your audio",
-      desc: "Drag any MP3, WAV, or FLAC file. We accept tracks up to 10 minutes long.",
+      title: "Add your audio",
+      desc: "Drag any MP3, WAV, or FLAC file, up to 50MB.",
       bg: "linear-gradient(160deg, #fff7ed 0%, #fff1e6 100%)",
       iconBg: "#ea580c",
     },

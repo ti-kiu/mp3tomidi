@@ -100,7 +100,7 @@ export default function Home() {
               <span>Get the notes.</span>
             </>
           }
-          description="Your file never leaves the browser. Preview the notes, then download a .mid file you can open in Ableton, FL Studio, or Logic."
+          description="Your audio never leaves your device. Check the detected notes, then download a .mid file you can open in Ableton, FL Studio, or Logic."
         />
         <HowItWorks />
         <Features />

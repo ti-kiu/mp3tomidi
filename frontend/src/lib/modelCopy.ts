@@ -14,3 +14,16 @@ export const ACCURACY_ANSWER =
 
 export const HOME_DESCRIPTION =
   "Convert MP3, WAV, and FLAC to MIDI in your browser with Spotify's open-source Basic Pitch model. Free, private, no signup, and no file upload.";
+
+/** Client-side cap. 50 × 1024 × 1024 matches the drop-zone size display (bytes / 1024 / 1024). */
+export const MAX_AUDIO_BYTES = 50 * 1024 * 1024;
+
+export const FILE_TOO_LARGE_MESSAGE =
+  "This file is larger than 50MB. The limit is 50MB.";
+
+export const FILE_SIZE_ANSWER =
+  "We support audio files up to 50MB. For best results, we recommend using clean, single-instrument recordings or separated stems.";
+
+export function exceedsAudioSizeLimit(sizeBytes: number): boolean {
+  return sizeBytes > MAX_AUDIO_BYTES;
+}
