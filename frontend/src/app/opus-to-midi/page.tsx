@@ -50,7 +50,10 @@ export default function OpusToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Opus to MIDI", href: "/opus-to-midi" }]} />
         </div>
-        <Hero title="Convert OPUS to MIDI in your browser" />
+        <Hero
+          title="Convert OPUS to MIDI in your browser"
+          description="Drop in any OPUS. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

@@ -50,7 +50,10 @@ export default function M4AToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "M4A to MIDI", href: "/m4a-to-midi" }]} />
         </div>
-        <Hero title="Convert M4A to MIDI in your browser" />
+        <Hero
+          title="Convert M4A to MIDI in your browser"
+          description="Drop in any M4A. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

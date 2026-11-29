@@ -50,7 +50,17 @@ export default function VocalsToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Vocals to MIDI", href: "/vocals-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero
+          title="Convert Vocals to MIDI in your browser"
+          subtitle={
+            <>
+              Drop a track.
+              <br />
+              <span>Get the notes.</span>
+            </>
+          }
+          description="Drop in any vocals audio. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

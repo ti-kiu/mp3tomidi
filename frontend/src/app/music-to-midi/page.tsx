@@ -50,7 +50,17 @@ export default function MusicToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Music to MIDI", href: "/music-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero
+          title="Convert Music to MIDI in your browser"
+          subtitle={
+            <>
+              Drop a track.
+              <br />
+              <span>Get the notes.</span>
+            </>
+          }
+          description="Drop in any music. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />
