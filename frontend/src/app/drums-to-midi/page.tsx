@@ -50,7 +50,17 @@ export default function DrumsToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Drums to MIDI", href: "/drums-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero
+          title="Convert Drums to MIDI in your browser"
+          subtitle={
+            <>
+              Drop a track.
+              <br />
+              <span>Get the notes.</span>
+            </>
+          }
+          description="Drop in any drums audio. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

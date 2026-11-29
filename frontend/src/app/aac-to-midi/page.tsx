@@ -50,7 +50,10 @@ export default function AACToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "AAC to MIDI", href: "/aac-to-midi" }]} />
         </div>
-        <Hero title="Convert AAC to MIDI in your browser" />
+        <Hero
+          title="Convert AAC to MIDI in your browser"
+          description="Drop in any AAC. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

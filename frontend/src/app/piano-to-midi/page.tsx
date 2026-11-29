@@ -50,7 +50,17 @@ export default function PianoToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "Piano to MIDI", href: "/piano-to-midi" }]} />
         </div>
-        <Hero />
+        <Hero
+          title="Convert Piano to MIDI in your browser"
+          subtitle={
+            <>
+              Drop a track.
+              <br />
+              <span>Get the notes.</span>
+            </>
+          }
+          description="Drop in any piano audio. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

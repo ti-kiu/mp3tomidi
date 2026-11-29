@@ -50,7 +50,10 @@ export default function FLACToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "FLAC to MIDI", href: "/flac-to-midi" }]} />
         </div>
-        <Hero title="Convert FLAC to MIDI in your browser" />
+        <Hero
+          title="Convert FLAC to MIDI in your browser"
+          description="Drop in any FLAC. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />

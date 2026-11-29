@@ -50,7 +50,10 @@ export default function WMAToMidiPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: "WMA to MIDI", href: "/wma-to-midi" }]} />
         </div>
-        <Hero title="Convert WMA to MIDI in your browser" />
+        <Hero
+          title="Convert WMA to MIDI in your browser"
+          description="Drop in any WMA. Spotify's open-source Basic Pitch model transcribes notes in your browser and downloads a MIDI file you can open in Ableton, FL Studio, or Logic."
+        />
         <HowItWorks />
         <Features />
         <FAQ />
