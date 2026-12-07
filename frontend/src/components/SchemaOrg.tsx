@@ -29,14 +29,6 @@ export function WebSiteSchema() {
     name: "MP3toMIDI",
     url: "https://mp3tomidi.vip",
     description: "Free online MP3 to MIDI converter based on Spotify's open-source Basic Pitch model. Browser-side transcription. No upload, no signup.",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: "https://mp3tomidi.vip/search?q={search_term_string}",
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 
   return (
