@@ -4,11 +4,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { WebPageSchema } from "@/components/Schema";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "MIDI to MP3 Converter Online — Free | MP3toMIDI",
   description:
-    "Convert MIDI to MP3 in your browser. Free, no signup. Coming soon — join the waitlist to be notified.",
+    "MIDI is note data, not audio. Render it through a DAW or SoundFont and export MP3. In-browser MIDI to MP3 on this site is coming soon.",
   keywords: [
     "midi to mp3",
     "midi to mp3 converter",
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "MIDI to MP3 Converter Online — Free",
-    description: "Convert MIDI to MP3 in your browser. Free, no signup.",
+    description:
+      "MIDI is note data, not audio. Render it through a DAW or SoundFont and export MP3. In-browser conversion is coming soon.",
     url: "https://mp3tomidi.vip/midi-to-mp3",
     siteName: "MP3toMIDI",
     locale: "en_US",
@@ -34,7 +36,7 @@ export default function MidiToMp3Page() {
     <>
       <WebPageSchema
         title="MIDI to MP3 Converter Online — Free"
-        description="Convert MIDI to MP3 in your browser. Free, no signup. Coming soon."
+        description="MIDI is note data, not audio. Render it through a DAW or SoundFont and export MP3. In-browser MIDI to MP3 is coming soon."
         url="https://mp3tomidi.vip/midi-to-mp3"
       />
       <Header />
@@ -42,31 +44,51 @@ export default function MidiToMp3Page() {
         <div className="container">
           <Breadcrumbs items={[{ name: "MIDI to MP3", href: "/midi-to-mp3" }]} />
         </div>
-        <section className="coming-soon">
+        <section className="landing-hero">
           <div className="container">
-            <span className="eyebrow">COMING SOON</span>
+            <span className="eyebrow">Coming soon</span>
             <h1>MIDI to MP3 Converter</h1>
-            <p>
-              We&apos;re building a free, browser-based MIDI to MP3 converter.
-              No uploads, no signup — just drop your MIDI file and get an MP3.
-            </p>
-            <div className="coming-soon-features">
-              <div className="coming-soon-item">
-                <span className="material-icons-outlined">music_note</span>
-                <span>Upload MIDI files</span>
-              </div>
-              <div className="coming-soon-item">
-                <span className="material-icons-outlined">piano</span>
-                <span>Choose SoundFont instruments</span>
-              </div>
-              <div className="coming-soon-item">
-                <span className="material-icons-outlined">download</span>
-                <span>Download high-quality MP3</span>
+          </div>
+        </section>
+        <section>
+          <div className="container">
+            <div className="article-body">
+              <p>
+                In-browser MIDI to MP3 is not available yet. MIDI files contain note data, not audio.
+                To hear the music, you need to render the MIDI through an instrument and save the
+                output as an audio file. That is what converting MIDI to MP3 means.
+              </p>
+              <p>
+                There are a few ways to do this. The simplest is using a DAW like Ableton, FL Studio,
+                or Logic Pro — import the MIDI, assign an instrument, and export as MP3. If you
+                don&apos;t have a DAW, free tools like SynthFont or online renderers can do the job.
+                SoundFont files (.sf2) provide realistic instrument samples for the playback.
+              </p>
+              <h2>Choosing the right instrument</h2>
+              <p>
+                The sound quality of your MP3 depends on the instrument you use. A good piano
+                SoundFont will make a MIDI piano piece sound realistic. A cheap General MIDI set will
+                sound like a 1990s ringtone. Match the instrument to the original source material for
+                the best results.
+              </p>
+              <p>
+                Adding a touch of reverb after rendering makes a big difference. Dry MIDI playback
+                sounds lifeless and artificial. Even a small room reverb places the sound in a
+                physical space and makes it much more pleasant to listen to.
+              </p>
+              <h2>Export settings</h2>
+              <p>
+                When rendering to MP3, use at least 192kbps for decent quality. For professional use,
+                render to WAV first, then convert to MP3 only if you need the smaller file size.
+                Normalize the output to avoid clipping or quiet playback. Need to go the other way?
+                Try our <Link href="/">MP3 to MIDI converter</Link>.
+              </p>
+              <div className="landing-cta">
+                <Link href="/" className="cta">
+                  Try Our MP3 to MIDI Converter Instead
+                </Link>
               </div>
             </div>
-            <a href="#convert" className="coming-soon-cta">
-              Try Our MP3 to MIDI Converter Instead →
-            </a>
           </div>
         </section>
         <RelatedTools currentPath="/midi-to-mp3" />

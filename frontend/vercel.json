@@ -19,6 +19,8 @@
     { "source": "/blog/mp3-to-midi-online-free", "destination": "/", "statusCode": 301 },
     { "source": "/blog/mp3-to-midi-online-free/", "destination": "/", "statusCode": 301 },
     { "source": "/blog/midi-converter-online", "destination": "/", "statusCode": 301 },
-    { "source": "/blog/midi-converter-online/", "destination": "/", "statusCode": 301 }
+    { "source": "/blog/midi-converter-online/", "destination": "/", "statusCode": 301 },
+    { "source": "/convert-midi-to-mp3", "destination": "/midi-to-mp3", "statusCode": 301 },
+    { "source": "/convert-midi-to-mp3/", "destination": "/midi-to-mp3", "statusCode": 301 }
   ]
 }

@@ -8,19 +8,21 @@ import Link from "next/link";
 import RelatedTools from "@/components/RelatedTools";
 
 export const metadata: Metadata = {
-  title: "How to Convert YouTube Videos to MIDI for Free",
+  title: "YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free",
   description:
-    "Learn how to convert YouTube videos to MIDI files for free. Extract melodies, chords, and notes from any YouTube video using AI.",
+    "Learn how to convert a YouTube video to MIDI for free. Extract the audio, then save a YouTube to MIDI file.",
   keywords: [
     "youtube to midi",
+    "youtube video to midi",
+    "youtube to midi file",
     "convert youtube to midi",
     "youtube midi converter",
     "extract midi from youtube",
     "youtube to midi free",
   ],
   openGraph: {
-    title: "How to Convert YouTube Videos to MIDI for Free",
-    description: "Extract melodies and notes from YouTube videos as MIDI files — free, step by step.",
+    title: "YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free",
+    description: "Convert a YouTube video to MIDI for free, then save a YouTube to MIDI file.",
     url: "https://mp3tomidi.vip/blog/youtube-to-midi-guide",
     images: [{ url: "https://mp3tomidi.vip/blog/youtube-to-midi-guide/cover.svg", width: 1200, height: 630 }],
   },
@@ -54,8 +56,8 @@ export default function Article() {
   return (
     <>
       <ArticleSchema
-        title="How to Convert YouTube Videos to MIDI for Free"
-        description="Extract melodies and notes from YouTube videos as MIDI files — free, step by step."
+        title="YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free"
+        description="Convert a YouTube video to MIDI for free, then save a YouTube to MIDI file."
         url="https://mp3tomidi.vip/blog/youtube-to-midi-guide"
         datePublished="2026-08-19"
         dateModified="2026-08-19"
@@ -69,7 +71,7 @@ export default function Article() {
 
           <header className="article-header">
             <span className="eyebrow">TUTORIAL</span>
-            <h1>How to Convert YouTube Videos to MIDI for Free</h1>
+            <h1>YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free</h1>
             <p className="article-meta">Updated August 2026 · 7 min read</p>
           </header>
 
@@ -80,7 +82,7 @@ export default function Article() {
           <div className="article-body">
             <p>
               You found a song on YouTube and want the notes. Maybe it's a piano cover, a guitar
-              solo, or a synth melody you want to remix. You can even <Link href="/song-to-midi">convert the entire song to MIDI</Link>. Whatever the case, converting YouTube to
+              solo, or a synth melody you want to remix. You can even <Link href="/song-to-midi">convert the entire song to MIDI</Link>. Whatever the case, converting a YouTube video to
               MIDI is a two-step process: extract the audio, then convert it to MIDI.
             </p>
             <p>
@@ -110,7 +112,7 @@ export default function Article() {
               audio from the video. This gives you an MP3, M4A, or WAV file. Then you run that audio
               file through an{" "}
               <Link href="/audio-to-midi">AI audio-to-MIDI converter</Link> that detects the notes
-              and outputs a standard MIDI file.
+              and outputs a YouTube to MIDI file.
             </p>
             <p>
               The entire process takes about 2 minutes. No software installation required for either
@@ -172,7 +174,7 @@ export default function Article() {
               <figcaption>The piano roll preview lets you check the result before downloading.</figcaption>
             </figure>
 
-            <h3>Step 3: Use the MIDI file</h3>
+            <h3>Step 3: Use the YouTube to MIDI File</h3>
             <p>
               The downloaded <Link href="/">.mid MIDI file</Link> works in any DAW — Ableton, FL Studio, Logic Pro,
               GarageBand, Cubase, or Reaper. Import it and you'll see every note on a piano roll.
