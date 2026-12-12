@@ -33,7 +33,6 @@ export default function Footer() {
             <h4>Tools</h4>
             <ul>
               <li><Link href="/">MP3 to MIDI</Link></li>
-              <li><Link href="/convert-midi-to-mp3">Convert MIDI to MP3</Link></li>
             </ul>
           </div>
 

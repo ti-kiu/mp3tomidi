@@ -29,10 +29,6 @@ const instruments: Tool[] = [
   { href: "/music-to-midi", label: "Music to MIDI", desc: "Convert music files to MIDI" },
 ];
 
-const longTail: Tool[] = [
-  { href: "/convert-midi-to-mp3", label: "Convert MIDI to MP3", desc: "MIDI to audio is not available in the browser yet" },
-];
-
 // 信息/资源页
 const resources: Tool[] = [
   { href: "/what-is-midi", label: "What is MIDI?", desc: "Learn about the MIDI format" },
@@ -57,7 +53,7 @@ const relatedMap: Record<string, Tool[]> = {
   "/wma-to-midi": [converters[0], converters[1], converters[9], instruments[0], resources[0]],
   "/opus-to-midi": [converters[0], converters[1], converters[9], instruments[0], resources[0]],
   "/audio-to-midi": [converters[0], converters[1], converters[2], instruments[0], resources[0]],
-  "/midi-to-mp3": [converters[0], converters[1], converters[9], longTail[0], resources[0]],
+  "/midi-to-mp3": [converters[0], converters[1], converters[9], resources[0]],
 
   // 乐器/场景提取页
   "/piano-to-midi": [converters[0], converters[1], instruments[1], instruments[2], instruments[3], resources[0]],
@@ -68,8 +64,6 @@ const relatedMap: Record<string, Tool[]> = {
   "/youtube-to-midi": [converters[0], converters[1], instruments[5], instruments[6], resources[0]],
   "/song-to-midi": [converters[0], converters[1], instruments[5], instruments[7], resources[0]],
   "/music-to-midi": [converters[0], converters[1], instruments[6], resources[0]],
-
-  "/convert-midi-to-mp3": [converters[10], converters[0], converters[1], resources[0]],
 
   // 信息页
   "/what-is-midi": [converters[0], converters[1], converters[9], converters[10]],

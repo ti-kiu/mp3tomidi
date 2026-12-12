@@ -110,7 +110,6 @@ const HOW_TOS: Record<string, HowToSpec> = {
     ],
   },
   "/midi-to-mp3": MIDI_TO_AUDIO,
-  "/convert-midi-to-mp3": MIDI_TO_AUDIO,
   "/features": {
     name: "How MP3toMIDI Converts Audio to MIDI",
     description:
@@ -203,7 +202,6 @@ const TOOL_NAMES: Record<string, string> = {
   "/music-to-midi": "Music to MIDI Converter",
   "/youtube-to-midi": "Song Audio to MIDI Converter",
   "/midi-to-mp3": "MIDI to MP3 Converter",
-  "/convert-midi-to-mp3": "MIDI to MP3 Converter",
 };
 
 export function toolSchemaForPath(path: string): {
@@ -217,8 +215,7 @@ export function toolSchemaForPath(path: string): {
     normalized === "/"
       ? "https://mp3tomidi.vip"
       : `https://mp3tomidi.vip${normalized}`;
-  const comingSoon =
-    normalized === "/midi-to-mp3" || normalized === "/convert-midi-to-mp3";
+  const comingSoon = normalized === "/midi-to-mp3";
   const description = comingSoon
     ? "In-browser MIDI to MP3 rendering is not available yet. Audio-to-MIDI conversion on this site uses Spotify's open-source Basic Pitch model and runs locally."
     : `${name} for the browser. Transcription uses Spotify's open-source Basic Pitch model on your device. No upload and no signup.`;
