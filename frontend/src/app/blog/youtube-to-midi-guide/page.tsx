@@ -10,7 +10,7 @@ import RelatedTools from "@/components/RelatedTools";
 export const metadata: Metadata = {
   title: "YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free",
   description:
-    "Learn how to convert a YouTube video to MIDI for free. Extract the audio, then save a YouTube to MIDI file.",
+    "Learn how to convert a YouTube video to MIDI for free. Extract the audio, then download the YouTube to MIDI file.",
   keywords: [
     "youtube to midi",
     "youtube video to midi",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free",
-    description: "Convert a YouTube video to MIDI for free, then save a YouTube to MIDI file.",
+    description: "Convert a YouTube video to MIDI for free, then download the YouTube to MIDI file.",
     url: "https://mp3tomidi.vip/blog/youtube-to-midi-guide",
     images: [{ url: "https://mp3tomidi.vip/blog/youtube-to-midi-guide/cover.svg", width: 1200, height: 630 }],
   },
@@ -57,7 +57,7 @@ export default function Article() {
     <>
       <ArticleSchema
         title="YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free"
-        description="Convert a YouTube video to MIDI for free, then save a YouTube to MIDI file."
+        description="Convert a YouTube video to MIDI for free, then download the YouTube to MIDI file."
         url="https://mp3tomidi.vip/blog/youtube-to-midi-guide"
         datePublished="2026-08-19"
         dateModified="2026-08-19"
@@ -112,7 +112,7 @@ export default function Article() {
               audio from the video. This gives you an MP3, M4A, or WAV file. Then you run that audio
               file through an{" "}
               <Link href="/audio-to-midi">AI audio-to-MIDI converter</Link> that detects the notes
-              and outputs a YouTube to MIDI file.
+              and outputs a standard MIDI file.
             </p>
             <p>
               The entire process takes about 2 minutes. No software installation required for either
@@ -174,9 +174,9 @@ export default function Article() {
               <figcaption>The piano roll preview lets you check the result before downloading.</figcaption>
             </figure>
 
-            <h3>Step 3: Use the YouTube to MIDI File</h3>
+            <h3>Step 3: Use the MIDI file</h3>
             <p>
-              The downloaded <Link href="/">.mid MIDI file</Link> works in any DAW — Ableton, FL Studio, Logic Pro,
+              Download the <Link href="/">YouTube to MIDI file</Link> and open it in your DAW — Ableton, FL Studio, Logic Pro,
               GarageBand, Cubase, or Reaper. Import it and you'll see every note on a piano roll.
               From there you can:
             </p>

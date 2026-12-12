@@ -51,7 +51,7 @@ const posts = [
   {
     slug: "youtube-to-midi-guide",
     title: "YouTube to MIDI: How to Convert a YouTube Video to MIDI for Free",
-    excerpt: "Learn how to convert a YouTube video to MIDI for free, then save a YouTube to MIDI file.",
+    excerpt: "Learn how to convert a YouTube video to MIDI for free, then download the YouTube to MIDI file.",
     date: "September 2026",
     tag: "TUTORIAL",
   },
